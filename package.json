@@ -2,6 +2,7 @@
   "name": "ca-billing",
   "version": "0.1.0",
   "private": true,
+  "author": "Harsh Mahajan (HM) — Creator & Builder <team@digitaltriangle.in>",
   "scripts": {
     "dev": "next dev --port 3001",
     "build": "prisma generate && next build",
